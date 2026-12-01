@@ -207,6 +207,8 @@ To report a security vulnerability, please use [GitHub's private vulnerability r
 
 Apache 2.0 — see [LICENSE](LICENSE). The Ancroo name and the anchor logo are not covered by this license and remain the property of the author.
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 **Important:** This license covers the ancroo-stack orchestration code (shell scripts, Docker Compose files, configuration templates). Each module's software runs in its own Docker container and is governed by its own license — see [NOTICE](NOTICE) for details.
 
 ## Author
